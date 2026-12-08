@@ -1,463 +1,277 @@
 # 🏦 Banking Risk & Fraud Analytics Platform
-### Enterprise-Scale Fraud Detection, Customer Risk Intelligence & Business Analytics using Python, Power BI, DAX & Power Query
+### Large-Scale Transaction Analysis | Fraud Pattern Investigation | Financial Risk Intelligence | Power BI
 
-![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow?logo=powerbi)
-![Python](https://img.shields.io/badge/Python-Analytics-blue?logo=python)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Processing-150458?logo=pandas)
-![DAX](https://img.shields.io/badge/DAX-Measures-green)
-![Status](https://img.shields.io/badge/Status-Completed-success)
+**An interactive banking analytics solution built to explore transaction behaviour, investigate fraudulent activity, and understand financial risk using 6.3M+ synthetic mobile-banking transaction records.**
 
 ---
 
-# 📌 Project Overview
+## 📌 Project Overview
 
-Banking institutions process millions of financial transactions every day, making fraud detection and customer risk assessment one of the most critical challenges in financial services.
+The **Banking Risk & Fraud Analytics Platform** is an end-to-end business intelligence project developed using Microsoft Power BI. It focuses on analyzing large-scale banking transaction data to understand fraud-related patterns, customer transaction behaviour, and financial risk indicators.
 
-This project presents an enterprise-style Banking Risk & Fraud Analytics Platform that analyzes large-scale banking transaction data to uncover fraudulent activities, detect suspicious customer behavior, identify balance anomalies, evaluate transaction risks, and generate executive-level business intelligence.
+With millions of transaction records, identifying meaningful patterns through manual inspection is difficult. This project transforms the raw dataset into an interactive analytical reporting environment using Power Query for data preparation, DAX for analytical calculations, and Power BI for data modelling and visualization.
 
-The solution combines Python-based data processing with Power BI interactive dashboards to transform raw banking transactions into actionable insights for fraud investigation and strategic decision-making.
+The dashboard provides multiple analytical perspectives, ranging from executive-level reporting to detailed fraud investigation, customer risk analysis, transaction behaviour, and business recommendations.
 
----
+The objective is to demonstrate how large-scale financial data can be converted into structured insights that support fraud monitoring, risk assessment, and informed business decision-making.
 
-# 🚀 Business Problem
+## 🎯 Business Problem
 
-Traditional fraud monitoring systems often struggle to identify sophisticated fraud patterns hidden within massive transaction volumes.
+Financial institutions process substantial volumes of transactions every day. Monitoring these transactions and understanding suspicious activity requires the ability to analyze transaction patterns, compare fraudulent and legitimate activity, and examine changes in financial behaviour.
 
-Banks require a centralized analytics solution capable of:
+Some of the key challenges addressed in this project include:
 
-- Detecting fraudulent transactions
-- Monitoring suspicious customer behavior
-- Identifying abnormal balance movements
-- Measuring fraud impact
-- Understanding fraud trends
-- Prioritizing high-risk customers
-- Supporting fraud investigation teams
-- Enabling data-driven business decisions
+- Understanding transaction patterns across different transaction types.
+- Examining the distribution of fraudulent and legitimate transactions.
+- Investigating characteristics associated with fraudulent activity.
+- Analyzing customer transaction behaviour and financial indicators.
+- Understanding transaction trends and potential risk patterns.
+- Presenting complex transaction data through accessible business intelligence reports.
 
----
+This project approaches these challenges through an interactive, multi-page Power BI dashboard.
 
-# 🎯 Project Objectives
+## 🎯 Project Objectives
 
-- Detect fraudulent banking transactions
-- Analyze customer risk profiles
-- Monitor fraud trends over time
-- Investigate suspicious transaction behavior
-- Detect balance anomalies
-- Identify high-risk transaction types
-- Build executive KPI dashboards
-- Generate strategic fraud prevention recommendations
+1. Analyze 6.3M+ synthetic mobile-banking transaction records.
+2. Explore transaction distributions and behavioural patterns.
+3. Examine fraudulent transactions in comparison with legitimate transactions.
+4. Investigate customer-level risk indicators.
+5. Analyze financial balance movements and transaction characteristics.
+6. Develop analytical KPIs and interactive visualizations.
+7. Translate analytical observations into business-oriented recommendations.
 
----
+## 📂 Dataset Description
 
-# 📊 Dataset Information
+The project uses a large-scale **synthetic mobile-banking transaction dataset** containing more than 6.3 million records.
 
-This project utilizes a large-scale synthetic banking transaction dataset containing millions of financial records that simulate real-world mobile banking operations.
+The dataset represents banking transaction activity and includes information relevant to transaction analysis and fraud investigation.
 
-### Dataset Features
+| Dataset Attribute | Description |
+|---|---|
+| Dataset size | 6.3M+ transaction records |
+| Domain | Banking and Financial Services |
+| Data type | Synthetic transaction data |
+| Primary focus | Transaction behaviour and fraud analysis |
+| Analytical environment | Microsoft Power BI |
 
-- Transaction Step
-- Transaction Type
-- Transaction Amount
-- Sender Balance
-- Receiver Balance
-- Balance Before Transaction
-- Balance After Transaction
-- Fraud Label
-- Fraud Flag
+### Key Analytical Dimensions
 
-The dataset enables comprehensive fraud analytics through transaction-level investigation and customer behavior analysis.
+The analysis focuses on available transaction attributes such as:
 
----
+- Transaction type
+- Transaction amount
+- Transaction behaviour
+- Fraud classification indicators
+- Customer-related transaction patterns
+- Account balance movements
 
-# ⚙️ Technology Stack
+*Note: The dataset is synthetic and is used for educational and portfolio purposes. It does not represent actual customer accounts or transactions from a financial institution.*
 
-| Category | Technologies |
-|-----------|--------------|
-| Programming | Python |
-| Data Processing | Pandas, NumPy |
-| Data Visualization | Power BI |
-| Data Modeling | Star Schema |
-| ETL | Power Query |
-| Analytics | DAX |
-| Reporting | Power BI Service |
-| Documentation | Microsoft Word |
+## 🛠️ Technology Stack
 
----
+| Technology | Purpose |
+|---|---|
+| Microsoft Power BI Desktop | Dashboard development and visualization |
+| Power Query | Data cleaning, transformation and preparation |
+| DAX | Measures, KPIs and analytical calculations |
+| Power BI Data Model | Organizing data for analytical reporting |
+| Power BI Service | Publishing and sharing the interactive dashboard |
 
-# 🏗️ Solution Architecture
+## 🔄 Data Processing & Project Methodology
 
-```
+### 1. Data Exploration
+- Examined the structure and characteristics of the banking transaction dataset.
+- Reviewed transaction attributes and fraud-related indicators.
+- Identified relevant dimensions for analytical reporting.
 
-Raw Banking Dataset
-│
-├── Data Cleaning
-│
-├── Missing Value Validation
-│
-├── Data Transformation
-│
-├── Feature Preparation
-│
-├── Power Query ETL
-│
-├── Data Modeling
-│
-├── DAX Calculations
-│
-├── Interactive Dashboards
-│
-└── Business Recommendations
+### 2. Data Cleaning & Transformation
+- Used Power Query to prepare the large transaction dataset.
+- Applied data transformations required for reporting.
+- Prepared relevant fields for consistent analytical use.
 
-```
+### 3. Data Modelling
+- Organized the prepared data within Power BI.
+- Established the reporting structure required for interactive analysis.
 
----
+### 4. DAX & KPI Development
+- Developed DAX calculations for analytical measures.
+- Created reporting metrics to examine transaction and fraud-related patterns.
+- Used calculated measures to support dashboard visualizations.
 
-# 🔄 Data Processing Pipeline
+### 5. Dashboard Development
+- Designed a seven-page interactive dashboard.
+- Organized the report into distinct analytical sections.
+- Used visualizations, filters and interactive reporting elements to explore different aspects of banking risk.
 
-### Data Cleaning
-
-- Data validation
-- Duplicate inspection
-- Data type conversion
-- Feature preparation
-- Transaction verification
-
-### Data Transformation
-
-- Optimized dataset structure
-- Transaction categorization
-- Customer-level aggregation
-- Fraud filtering
-- Relationship creation
-
-### Data Modeling
-
-- Star Schema implementation
-- Optimized relationships
-- Fact and dimension modeling
-- Performance optimization
-
----
-
-# 📈 Dashboard Pages
-
----
-
-## 1️⃣ Executive Overview
-
-Provides executive-level monitoring of banking operations.
-
-### KPIs
-
-- Total Transactions
-- Total Transaction Amount
-- Fraud Transactions
-- Fraud Rate
-- Fraud Loss
-- High Risk Customers
-
-### Visualizations
-
-- KPI Cards
-- Monthly Trend Analysis
-- Fraud Distribution
-- Transaction Volume
-- Fraud by Transaction Type
-
----
-
-## 2️⃣ Customer Risk Analysis
-
-Evaluates customer-level fraud exposure and risk indicators.
-
-### KPIs
-
-- High Risk Customers
-- Average Risk Score
-- Fraud Customers
-- Genuine Customers
-
-### Analysis
-
-- Customer Risk Segmentation
-- Risk Distribution
-- Customer Transaction Behaviour
-- Fraud vs Genuine Customers
-
----
-
-## 3️⃣ Fraud Investigation Dashboard
-
-Designed for operational fraud investigation.
-
-### Analysis
-
-- Suspicious Transactions
-- High Value Fraud Detection
-- Sender Investigation
-- Receiver Investigation
-- Transaction Pattern Analysis
-
-### Advanced Insights
-
-- Balance Anomaly Detection
-- Fraudulent Transaction Mapping
-- High Risk Account Identification
-
----
-
-## 4️⃣ Customer Behaviour Analytics
-
-Analyzes customer transaction patterns.
-
-### Visualizations
-
-- Transaction Type Analysis
-- Customer Spending Behaviour
-- Transaction Frequency
-- Transaction Amount Distribution
-- Behaviour Comparison
-
----
-
-## 5️⃣ Fraud Trend & Pattern Detection
-
-Identifies emerging fraud patterns.
-
-### Analysis
-
-- Fraud Trend Over Time
-- Fraud Growth
-- Fraud Distribution
-- Peak Fraud Periods
-- Transaction Pattern Mining
-
----
-
-## 6️⃣ Advanced Risk Metrics
-
-Provides advanced banking KPIs.
-
-### KPIs
-
-- Fraud Rate
-- Fraud Loss
-- Average Transaction Value
-- Fraud Amount
-- Balance Deviation
-- Suspicious Transaction Ratio
-
-### Insights
-
-- Risk Indicators
-- Fraud Concentration
-- Transaction Risk Metrics
-- Balance Movement Analysis
-
----
-
-## 7️⃣ Business Recommendations
-
-Converts analytics into strategic recommendations.
-
-### Recommendations
-
-- Real-time fraud monitoring
-- High-risk account surveillance
-- Automated anomaly detection
-- Multi-factor authentication
-- Transaction risk scoring
-- Continuous fraud model improvement
-
----
-
-# 📊 Advanced Analytics Performed
-
-### Fraud Analytics
-
-✔ Fraud Rate Analysis
-
-✔ Fraud Transaction Analysis
-
-✔ Fraud Loss Estimation
-
-✔ Fraud Concentration Analysis
-
----
-
-### Customer Risk Intelligence
-
-✔ Customer Risk Segmentation
-
-✔ High Risk Customer Identification
-
-✔ Customer Behaviour Analysis
-
-✔ Transaction Behaviour Monitoring
-
----
-
-### Transaction Intelligence
-
-✔ Transaction Type Analysis
-
-✔ High Value Transaction Detection
-
-✔ Suspicious Transaction Investigation
-
-✔ Transaction Volume Monitoring
-
----
-
-### Balance Intelligence
-
-✔ Balance Anomaly Detection
-
-✔ Sender Balance Analysis
-
-✔ Receiver Balance Analysis
-
-✔ Balance Change Monitoring
-
----
-
-# 📉 Business KPIs
-
-- Total Transactions
-- Total Transaction Amount
-- Fraud Transactions
-- Fraud Rate
-- Fraud Loss
-- High Risk Customers
-- Fraud Amount
-- Average Transaction Amount
-- Transaction Volume
-- Suspicious Transactions
-- Fraud Distribution
-- Balance Anomaly
-
----
-
-# 📌 Key Insights
-
-- Fraud is highly concentrated within **TRANSFER** and **CASH_OUT** transaction types.
-- High-value transactions exhibit a greater probability of fraudulent activity.
-- Significant balance deviations are strong indicators of suspicious transactions.
-- A relatively small proportion of transactions contributes disproportionately to overall fraud losses.
-- High-risk customer accounts can be identified using transaction behavior and balance movement analysis.
-- Fraud patterns become more visible when transaction type, amount, and balance anomalies are analyzed together.
-
----
-
-# 💡 Business Recommendations
-
-- Implement real-time monitoring for high-value transactions.
-- Deploy automated balance anomaly detection rules.
-- Strengthen authentication mechanisms for high-risk accounts.
-- Continuously monitor fraud trends using interactive dashboards.
-- Prioritize fraud investigations based on customer risk scores.
-- Establish proactive fraud alert systems for suspicious transaction behavior.
-- Enhance fraud prevention strategies using behavioral analytics.
-- Regularly review fraud patterns to improve operational risk management.
-
----
-
-# 📁 Project Structure
-
-```
-
+### 6. Business Interpretation
+- Examined the patterns visible across the dashboard.
+- Identified relevant observations from transaction and fraud analysis.
+- Presented business-oriented recommendations based on the analysis.
+
+## 📊 Dashboard Overview
+
+The project consists of seven dedicated Power BI dashboard pages.
+
+### 01. Executive Overview
+Provides a high-level summary of banking transaction activity and fraud-related metrics.
+
+**Analytical focus:**
+- Overall transaction performance
+- Fraud-related overview metrics
+- Transaction distribution
+- High-level financial activity
+
+### 02. Customer Risk Analysis
+Examines customer-related transaction patterns and risk indicators.
+
+**Analytical focus:**
+- Customer transaction behaviour
+- Risk-related patterns
+- Financial activity indicators
+- Customer-level analytical comparisons
+
+### 03. Fraud Investigation
+Focuses on examining fraudulent transaction activity and understanding its characteristics.
+
+**Analytical focus:**
+- Fraudulent transaction distribution
+- Transaction characteristics
+- Fraud-related comparisons
+- Investigation-oriented analysis
+
+### 04. Customer Behaviour Analytics
+Explores transaction behaviour to understand how banking activity varies across customers and transaction categories.
+
+**Analytical focus:**
+- Transaction behaviour
+- Transaction type distribution
+- Customer activity patterns
+- Behavioural comparisons
+
+### 05. Fraud Trend & Pattern Detection
+Examines fraud-related patterns and trends to support a better understanding of suspicious transaction activity.
+
+**Analytical focus:**
+- Fraud trends
+- Transaction pattern analysis
+- Distribution of fraudulent activity
+- Comparative trend analysis
+
+### 06. Advanced Risk Metrics
+Presents additional analytical measures for examining financial activity and risk-related indicators.
+
+**Analytical focus:**
+- Advanced analytical KPIs
+- Financial risk indicators
+- Transaction-related comparisons
+- Additional risk perspectives
+
+### 07. Business Recommendations
+Consolidates analytical observations into business-oriented recommendations.
+
+**Analytical focus:**
+- Key findings from the analysis
+- Fraud monitoring considerations
+- Risk assessment insights
+- Recommendations for improved transaction monitoring
+
+## 💡 Key Analytical Areas
+
+The project brings together several important banking analytics themes:
+
+| Analytical Area | Business Relevance |
+|---|---|
+| Transaction Analysis | Understand transaction activity and distribution |
+| Fraud Analysis | Examine fraudulent transaction patterns |
+| Customer Risk Analysis | Explore customer-related risk indicators |
+| Behavioural Analytics | Understand transaction behaviour |
+| Financial Analysis | Examine account balance movements |
+| Trend Analysis | Identify patterns across transaction activity |
+| Business Recommendations | Translate observations into actionable considerations |
+
+## 📁 Project Structure
+
+The repository is organized into the following sections:
+
+```text
 Banking-Risk-Fraud-Analytics/
 │
 ├── Dashboard/
-│ └── Banking Risk & Fraud Analytics.pbix
+│   ├── Banking Risk & Fraud Analytics.pbix
+│   └── Banking Risk & Fraud Analytics.pdf
 │
 ├── Dataset/
-│ └── Banking Dataset
+│   └── Banking Dataset
 │
 ├── Images/
-│ ├── Executive Overview.png
-│ ├── Customer Risk Analysis.png
-│ ├── Fraud Investigation.png
-│ ├── Behaviour Analytics.png
-│ ├── Fraud Trends.png
-│ ├── Risk Metrics.png
-│ └── Business Recommendations.png
+│   ├── Executive Overview.png
+│   ├── Customer Risk Analysis.png
+│   ├── Fraud Investigation.png
+│   ├── Customer Behaviour Analytics.png
+│   ├── Fraud Trend & Pattern Detection.png
+│   ├── Advanced Risk Metrics.png
+│   └── Business Recommendations.png
 │
 ├── Report/
-│ └── Banking Risk & Fraud Analytics Report.pdf
+│   └── Banking Risk & Fraud Analytics Report.pdf
 │
-├── README.md
-
+└── README.md
 ```
 
----
+## 🚀 Dashboard Deployment & Access
 
-# 📥 Download Complete Project
+### Interactive Power BI Dashboard
 
-Due to GitHub's file size limitations, the complete project (including the Power BI file and dataset) is hosted on OneDrive.
+<https://app.powerbi.com/links/eXYBygxqaX?ctid=56c1d497-700b-49cf-8f8d-3dd6b20d522f&pbi_source=linkShare&bookmarkGuid=a2f14667-034e-4e54-a637-8c46a4cf8d07>
 
-### 📂 Download Here
+The interactive report has been published on **Power BI Service**.
 
-```
-https://1drv.ms/f/c/cce4a5bc47b7e76e/IgCoW8elPvmnQITPNtHwkLMNAc0xMFL_7e13E7hR0tL2Qjg?e=u8XXim
-```
+**Access note:** The current sharing configuration is restricted to authorized organizational users. Public embedding through Power BI's Publish to web feature is currently unavailable because it is disabled by the administrator.
 
----
+### Dashboard PDF Preview
 
-# 🚀 How to Run
+[📊 View / Download the Power BI Dashboard PDF](Dashboard/Banking%20Risk%20%26%20Fraud%20Analytics.pdf)
 
-1. Download the project from the OneDrive link.
-2. Open the `.pbix` file using Power BI Desktop.
-3. Connect the dataset if prompted.
-4. Refresh the data model.
-5. Explore the interactive dashboards and business insights.
+The PDF provides a static preview of the dashboard pages for visitors who cannot access the interactive Power BI report.
 
----
+### Complete Project Files
 
-# 🎯 Skills Demonstrated
+[📂 Access the Complete Banking Risk & Fraud Analytics Project Folder](https://1drv.ms/f/c/cce4a5bc47b7e76e/IgCoW8elPvmnQITPNtHwkLMNAc0xMFL_7e13E7hR0tL2Qjg?e=u8XXim)
 
-### Data Analytics
+The folder contains the supporting project resources, dashboard, dataset resources, screenshots and documentation.
 
-- Data Cleaning
-- Data Transformation
-- Exploratory Data Analysis
-- Business Intelligence
-- Banking Analytics
+## 📈 Project Deliverables
 
-### Power BI
+- Seven-page interactive Power BI dashboard.
+- Large-scale banking transaction analysis using 6.3M+ synthetic records.
+- Data preparation and transformation using Power Query.
+- DAX-based analytical measures and KPIs.
+- Transaction behaviour and fraud pattern investigation.
+- Customer risk and financial activity analysis.
+- Business-oriented findings and recommendations.
+- Published Power BI Service report.
+- Exported dashboard PDF and project documentation.
 
-- Dashboard Design
-- Interactive Reporting
-- Data Modeling
-- DAX Measures
-- Power Query
-- KPI Development
+## ⚠️ Limitations & Disclaimer
 
-### Banking Analytics
+- The project uses synthetic banking transaction data rather than real financial institution records.
+- The analysis is intended for educational, analytical and portfolio demonstration purposes.
+- The dashboard supports investigation and understanding of fraud-related patterns; it should not be interpreted as a production-grade fraud detection system.
+- The Power BI Service report currently requires authorized access. Public web embedding is not enabled.
 
-- Fraud Detection
-- Customer Risk Analysis
-- Transaction Intelligence
-- Balance Anomaly Detection
-- Fraud Investigation
-- Risk Monitoring
-
-### Business Skills
-
-- Executive Reporting
-- KPI Development
-- Decision Support
-- Strategic Recommendations
-- Business Insights
-
----
-
-# 👩‍💻 Author
+## 👩‍💻 Author
 
 **Priyal Saxena**
 
-Aspiring Data Analyst | Python | SQL | Power BI | Excel | Business Intelligence | Data Visualization
+B.Tech – Computer Science and Engineering (AI & ML)
+
+- **GitHub:** [priyalsaxena28](https://github.com/priyalsaxena28)
+- **LinkedIn:** [Priyal Saxena](https://www.linkedin.com/in/priyal-saxena-b4002328a/)
 
 ---
 
-## ⭐ If you found this project helpful, consider giving it a star!
+
+**Banking Analytics | Fraud Investigation | Financial Risk Intelligence | Business Intelligence**
+
+*Turning large-scale transaction data into meaningful analytical insights.*
+
