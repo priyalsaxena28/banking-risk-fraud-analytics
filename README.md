@@ -181,11 +181,13 @@ The interactive report has been published on Power BI Service.
 
 **Access information:** Public web embedding is currently unavailable because the administrator has not enabled the Publish to web feature. The sharing link may require authorized organizational access.
 
-### 📄 Download Dashboard PDF
+### 📄 Power BI Dashboard – PDF Preview
 
-[**📥 View / Download Banking Fraud Risk Analysis Dashboard (PDF)**](./Dashboard/Banking%20Fraud%20Risk%20Analysis%20Dashboard.pdf)
+[**📊 View Banking Fraud Risk Analysis Dashboard (PDF)**](./Banking%20fraud%20risk%20analysis%20dashboard.pdf)
 
-The exported PDF contains a static version of the Power BI dashboard for convenient viewing and review.
+[**⬇️ Download Dashboard PDF**](https://raw.githubusercontent.com/priyalsaxena28/banking-risk-fraud-analytics/main/Banking%20fraud%20risk%20analysis%20dashboard.pdf)
+
+The exported PDF contains the seven-page static dashboard preview. The PDF can be downloaded and viewed independently of Power BI Service.
 
 ### 📂 Complete Project Files
 
